@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Order — Kabhi B Bakery, Patan</title>
+  <meta name="description" content="Contact Kabhi B Bakery, Patan — address, phone, opening hours, map and order enquiry form." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+
+  <div class="topbar">
+    <span>Freshly baked every day</span>
+    <span class="dot">·</span>
+    <span>Phone orders with advance payment</span>
+    <span class="dot">·</span>
+    <span data-open-status>Open now</span>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Kabhi B Bakery — home">
+        <img src="assets/kabhi-logo.webp" alt="Kabhi B Bakery" class="brand-logo"
+             onerror="this.classList.add('is-missing')" />
+        <span class="brand-fallback"><strong>Kabhi B</strong><small>Bakery · Patan</small></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="primary-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Menu</a>
+        <a href="contact.html" class="is-active">Contact</a>
+        <a href="tel:+918488074884" class="nav-cta">Call to order</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="kicker">Contact</span>
+      <h1>Order, ask, or drop by</h1>
+      <p>The fastest way to place an order is a phone call. Prefer to write it down first?
+        Fill in the form and we'll have your details ready.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-2" style="align-items:start;gap:2rem">
+
+        <!-- FORM -->
+        <div class="form-wrap reveal">
+          <div class="form-success" id="form-success" role="status">
+            <h3>Enquiry ready</h3>
+            <p id="form-summary"></p>
+            <a href="tel:+918488074884" class="btn btn-primary">Call to confirm</a>
+          </div>
+
+          <h2 style="font-size:1.5rem">Order &amp; enquiry form</h2>
+          <p class="muted" style="font-size:.9rem;margin-bottom:1.5rem">
+            Fields marked * are required.
+          </p>
+
+          <!-- To receive these by email instead, sign up at formspree.io and add:
+               action="https://formspree.io/f/YOUR_ID" method="POST"  to this tag -->
+          <form id="enquiry-form" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="name">Your name *</label>
+                <input id="name" name="name" type="text" autocomplete="name" placeholder="Full name" />
+                <span class="error">Please enter your name.</span>
+              </div>
+
+              <div class="field">
+                <label for="phone">Phone number *</label>
+                <input id="phone" name="phone" type="tel" inputmode="numeric"
+                       autocomplete="tel" placeholder="10-digit mobile number" />
+                <span class="error">Please enter a valid 10-digit number.</span>
+              </div>
+
+              <div class="field full">
+                <label for="item">What would you like?</label>
+                <input id="item" name="item" type="text"
+                       placeholder="e.g. Black Forest Cake 450 g" />
+              </div>
+
+              <div class="field">
+                <label for="qty">Quantity</label>
+                <input id="qty" name="qty" type="text" placeholder="e.g. 1" />
+              </div>
+
+              <div class="field">
+                <label for="date">Preferred pickup date</label>
+                <input id="date" name="date" type="date" />
+              </div>
+
+              <div class="field full">
+                <label for="message">Message</label>
+                <textarea id="message" name="message"
+                          placeholder="Flavour, weight, design, timing or any question…"></textarea>
+              </div>
+
+              <div class="field full">
+                <button type="submit" class="btn btn-primary btn-block">Send enquiry</button>
+              </div>
+            </div>
+            <p class="form-note">
+              Orders are confirmed over the phone with advance online payment.
+              Home delivery is not available — please collect from the outlet.
+            </p>
+          </form>
+        </div>
+
+        <!-- INFO -->
+        <div class="reveal">
+          <div class="card" style="padding:1.75rem">
+            <h3 style="margin-bottom:1rem">Reach us directly</h3>
+            <ul class="info">
+              <li>
+                <div>
+                  <strong>Phone</strong>
+                  <a href="tel:+918488074884">084880 74884</a>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <strong>Address</strong>
+                  Gf/11, Krishna Complex, Patan – Chanasma Highway Road,<br />
+                  near Golden Chokdi, opposite Garg Bazar,<br />
+                  Vishnunagar, Patan, Gujarat 384265
+                </div>
+              </li>
+              <li>
+                <div>
+                  <strong>Status</strong>
+                  <span data-open-status>Open now</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="hours" style="margin-top:1.25rem">
+            <h3>Opening hours</h3>
+            <ul>
+              <li data-day="Sat"><span>Saturday</span><span>9:00 AM – 12:00 AM</span></li>
+              <li data-day="Sun"><span>Sunday</span><span>8:30 AM – 12:00 AM</span></li>
+              <li data-day="Mon"><span>Monday</span><span>8:30 AM – 12:00 AM</span></li>
+              <li data-day="Tue"><span>Tuesday</span><span>9:00 AM – 12:00 AM</span></li>
+              <li data-day="Wed"><span>Wednesday</span><span>9:00 AM – 12:00 AM</span></li>
+              <li data-day="Thu"><span>Thursday</span><span>9:00 AM – 12:00 AM</span></li>
+              <li data-day="Fri"><span>Friday</span><span>9:00 AM – 12:00 AM</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- MAP -->
+      <div class="map reveal" style="margin-top:2.5rem">
+        <iframe
+          title="Map showing Kabhi B Bakery, Patan"
+          src="https://www.google.com/maps?q=Kabhi%20B%20Bakery%2C%20Krishna%20Complex%2C%20Patan%20-%20Chanasma%20Highway%20Rd%2C%20Patan%2C%20Gujarat%20384265&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen></iframe>
+      </div>
+      <div class="center" style="margin-top:1.25rem">
+        <a class="btn btn-ghost"
+           href="https://www.google.com/maps/search/?api=1&query=Kabhi%20B%20Bakery%20Krishna%20Complex%20Patan%20Gujarat%20384265"
+           target="_blank" rel="noopener">Open in Google Maps</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <strong>Kabhi B Bakery</strong>
+          <p style="margin:0">Fresh cakes, pastries, breads and snacks in Patan.<br />Open till midnight, every day.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="products.html">Menu</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Visit</h4>
+          <ul>
+            <li>Gf/11, Krishna Complex,<br />Patan – Chanasma Highway Rd,<br />Patan, Gujarat 384265</li>
+            <li><a href="tel:+918488074884">084880 74884</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Kabhi B Bakery, Patan.</span>
+        <span>Student project website</span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="tel:+918488074884" class="call-fab">Call to order</a>
+  <script src="assets/script.js"></script>
+</body>
+</html>
